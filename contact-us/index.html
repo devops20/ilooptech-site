@@ -45,12 +45,12 @@
 
       <!--
         FORM DELIVERY: uses Web3Forms (free, no server needed — works on any static host).
-        To turn it on: get a free access key at https://web3forms.com with the inbox that
-        should receive messages, then replace YOUR_WEB3FORMS_ACCESS_KEY below. Until then
-        the form says it is not set up yet instead of silently losing messages.
+        The access key below only lets visitors send messages TO the owner's inbox; it is
+        meant to be public. To change the receiving inbox, create a new key at
+        https://web3forms.com and replace it here.
       -->
       <form id="contact" class="card" action="https://api.web3forms.com/submit" method="POST" novalidate>
-        <input type="hidden" name="access_key" value="YOUR_WEB3FORMS_ACCESS_KEY">
+        <input type="hidden" name="access_key" value="295d4091-6160-43bd-8dd3-41d9d8c0b7c4">
         <input type="hidden" name="subject" value="New message from ilooptech.com">
         <input type="checkbox" name="botcheck" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <div class="field">
